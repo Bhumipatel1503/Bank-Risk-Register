@@ -120,5 +120,4 @@ I learned how to:
 
 The completed risk register provides a structured overview of the bank's potential security risks and helps identify which risks should be prioritised for further mitigation and security controls.
 ```
-✅ make your GitHub profile look like a **professional cybersecurity portfolio**
-✅ or improve your other project READMEs so they all match this quality
+
