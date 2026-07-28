@@ -1,6 +1,3 @@
-Here is your **clean README.md (ready to copy and paste into GitHub)**:
-
-```markdown
 # 🏦 Bank Risk Register – Cybersecurity Risk Assessment
 
 ## 📌 Project Description
