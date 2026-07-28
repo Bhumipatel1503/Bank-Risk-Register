@@ -98,6 +98,7 @@ Working with external companies can increase data security risks because it crea
 The completed risk assessment is available below:
 
 📄 [View the Bank Risk Register PDF](Bank_Risk_Register.pdf)
+
 ---
 
 ## 📚 Key Takeaways
