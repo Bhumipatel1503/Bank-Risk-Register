@@ -95,10 +95,9 @@ Working with external companies can increase data security risks because it crea
 
 ## 📁 Project Files
 
-The completed risk assessment is available in the PDF included in this repository.
+The completed risk assessment is available below:
 
-**File:** `Bank_Risk_Register.pdf`
-
+📄 [View the Bank Risk Register PDF](Bank_Risk_Register.pdf)
 ---
 
 ## 📚 Key Takeaways
@@ -119,5 +118,4 @@ I learned how to:
 ## ✅ Project Outcome
 
 The completed risk register provides a structured overview of the bank's potential security risks and helps identify which risks should be prioritised for further mitigation and security controls.
-```
 
